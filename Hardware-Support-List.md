@@ -1,5 +1,3 @@
-# Hardware Support List
-
 The following is the hardware Support list for Accton's Open Network Linux.
 
 ## Supported Devices
