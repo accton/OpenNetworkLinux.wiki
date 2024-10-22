@@ -1,0 +1,1 @@
+* Previous information: https://opennetlinux.org/hcl.html
